@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Goa Places</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="box">
+
+        <!-- Image section -->
+        <div class="img-box">
+            <img src="OIP(3).webp" alt="Goa Beach">
+            <img src="OIP(4).webp" alt="Goa View">
+            <img src="download(1).webp" alt="Goa Travel">
+        </div>
+
+        <h1>🌴 Goa Places</h1>
+
+        <p>Enter place name:</p>
+        <input type="text" id="placeInput" placeholder="Eg: Baga">
+
+        <div class="btns">
+            <button onclick="addPlace()">Add</button>
+            <button onclick="removePlace()">Remove</button>
+        </div>
+
+        <p id="output"></p>
+
+        <h3>Famous Places:</h3>
+        <ul id="placeList"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
